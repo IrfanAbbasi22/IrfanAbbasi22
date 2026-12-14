@@ -1,14 +1,14 @@
 # Hi, I'm Irfan
 
-Full Stack Developer at NexGen Innovators, New Delhi. I build fast, reliable React and Next.js apps and integrate APIs, CRMs and AI tools.
+I'm a Full Stack Developer from New Delhi with 5+ years of building for the web. I started out in frontend and now work across the stack at NexGen Innovators: building React and Next.js apps, connecting APIs and CRMs, and adding AI where it genuinely helps people.
+
+**What I enjoy:** clean component architecture, fast pages, and turning messy manual workflows into simple automated ones.
+
+**Right now:** building a full-stack CRM side project with an AI feature, and going deeper into Node.js, databases and system design.
 
 **Stack:** React · Next.js · TypeScript · Node.js / Express · PostgreSQL · MongoDB · REST and GraphQL · PHP / WordPress
 
-### Recent work
-
-**[delhi-ivf.com](https://delhi-ivf.com/)**: rebuilt from React to Next.js, with a WhatsApp OTP enquiry flow and the LeadSquared CRM API. About 80% fewer spam enquiries and 100+ genuine leads a week.
-
-**[fundassist.ai](https://fundassist.ai/)**: AI lead-capture flow on WordPress (PHP, webhooks) connecting a WhatsApp chatbot, n8n workflows and an ElevenLabs voice agent. 300+ leads, about 70% converting to a callback.
+MCA from Manipal University Jaipur.
 
 ### Find me
 
